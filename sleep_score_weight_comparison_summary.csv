@@ -1,0 +1,3 @@
+comparison,increase_count,decrease_count,avg_pct_decrease
+score_stage_heavier vs score_baseline,47,141,2.63
+score_duration_lite vs score_baseline,42,146,4.63
